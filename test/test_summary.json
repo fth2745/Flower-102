@@ -1,0 +1,13 @@
+{
+  "test_samples": 6149,
+  "accuracies": {
+    "top1": 94.49,
+    "top3": 97.61,
+    "top5": 98.49
+  },
+  "macro_averages": {
+    "precision": 94.31,
+    "recall": 95.68,
+    "f1": 94.75
+  }
+}
